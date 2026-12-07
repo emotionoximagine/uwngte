@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[console_scripts]
+vibe-trading-cnx = cli:main
+vibe-trading-cnx-mcp = mcp_server:main
